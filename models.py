@@ -11,13 +11,12 @@ class BOOK:
 class COPY:
     copy_id: str
     book: BOOK
-    is_available: bool=True
+    is_available: bool = True
 
 @dataclass
 class LOAN:
     loan_id: str
     copy: COPY
-    borrower_name:str
+    borrower_name: str
     due_date: date
     returned: bool = False
-
